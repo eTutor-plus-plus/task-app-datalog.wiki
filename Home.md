@@ -1,3 +1,3 @@
-This task-app is used for the evaluation of Datalog rules.
+This task-app is used for the evaluation of Datalog and Answer Set Programming tasks.
 
 An exercise task generally consists of facts and rules. Facts define concrete relationships between objects. Facts therefore represent existing knowledge and are the expression of relations. The objects whose relationships to each other are mapped in facts are called terms. Rules can now be executed on the basis of a number of Datalog facts in order to derive new knowledge from the existing knowledge. The results are again Datalog facts.
