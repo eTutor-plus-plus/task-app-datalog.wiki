@@ -6,7 +6,7 @@ First, the corresponding datalog factrs are selected depending on the selected e
 
 ## 2. Execution
 
-In the next step, the submission and the solution get executed.
+In the next step, the submission and the solution get executed. Therefore the facts and the submission/solution get combined into one file.
 
 ### 2.1. Execution of Submission
 
